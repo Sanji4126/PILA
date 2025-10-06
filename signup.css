@@ -1,0 +1,111 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+ .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: rgba(0,0,0,0.6);
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 10;
+    }
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: orange;
+    }
+
+    .nav-buttons {
+      display: flex;
+      gap: 15px;
+    }
+
+    .btn {
+      padding: 10px 18px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .btn-login {
+      background: transparent;
+      border: 2px solid white;
+      color: white;
+    }
+
+    .btn-trial {
+      background: #ffa500;
+      color: black;
+    }
+
+.body {
+  background: url("straw-hat-pirates-sanji-k3v88dsmz6i3d0vr.jpg") center/cover no-repeat fixed;
+  height: 932px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 20px; 
+}
+
+.signup-card {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+.signup-card h2 {
+  margin-bottom: 20px;
+  color: orange;
+}
+
+.signup-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.signup-card input {
+  padding: 15px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+.signup-card button {
+  padding: 12px;
+  background: #ffaf0f;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.signup-card a {
+  color: #2575fc;
+  text-decoration: none;
+  font-weight: bold;
+}
+/* Responsive */
+@media (max-width: 480px) {
+  .signup-card {
+    padding: 30px 20px;
+  }
+}
